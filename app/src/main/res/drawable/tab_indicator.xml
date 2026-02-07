@@ -1,0 +1,5 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@color/orange"/>  <!-- Cambia el color como desees -->
+    <corners android:radius="0dp"/>  <!-- Esto asegura que los bordes no sean redondeados -->
+</shape>

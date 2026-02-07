@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".presentation.presentation.fragments.hotel.HotelViewpagerServicesFragment">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            app:layout_constraintBottom_toTopOf="@+id/btnHotelServices"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cardView4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center|top"
+                app:cardBackgroundColor="@android:color/transparent"
+                app:cardElevation="0dp"
+                app:cardMaxElevation="0dp">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        app:layout_constraintEnd_toEndOf="@+id/constraintLayout2"
+                        app:layout_constraintStart_toStartOf="@+id/constraintLayout2"
+                        app:layout_constraintTop_toBottomOf="@+id/constraintLayout2">
+
+                        <Button
+                            android:id="@+id/btnHotelReservaSeleccionarSalida"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="8dp"
+                            android:backgroundTint="@color/orange"
+                            android:text="Seleccionar"
+                            app:cornerRadius="8dp"
+                            app:layout_constraintBottom_toBottomOf="@+id/etHotelReservaFechaSalida"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            app:layout_constraintStart_toEndOf="@+id/etHotelReservaFechaSalida"
+                            app:layout_constraintTop_toTopOf="@+id/etHotelReservaFechaSalida" />
+
+                        <EditText
+                            android:id="@+id/etHotelReservaFechaSalida"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:clickable="false"
+                            android:editable="false"
+                            android:ems="10"
+                            android:focusable="false"
+                            android:hint="Fecha de salida"
+                            android:inputType="date"
+                            android:textColor="@color/white"
+                            android:textColorHint="@color/gray"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toTopOf="parent" />
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+
+                    <EditText
+                        android:id="@+id/etHotelReservaNombre"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:ems="10"
+                        android:hint="Nombre completo"
+                        android:inputType="text"
+                        android:textColor="@color/white"
+                        android:textColorHint="@color/gray"
+                        app:layout_constraintEnd_toEndOf="@+id/sprHabitaciones"
+                        app:layout_constraintStart_toStartOf="@+id/sprHabitaciones"
+                        app:layout_constraintTop_toBottomOf="@+id/sprHabitaciones" />
+
+                    <Spinner
+                        android:id="@+id/sprHabitaciones"
+                        android:layout_width="250dp"
+                        android:layout_height="wrap_content"
+                        android:dropDownSelector="@color/orange"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <EditText
+                        android:id="@+id/etHotelReservaCorreo"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:ems="10"
+                        android:hint="Correo electronico"
+                        android:inputType="text"
+                        android:textColor="@color/white"
+                        android:textColorHint="@color/gray"
+                        app:layout_constraintEnd_toEndOf="@+id/etHotelReservaNombre"
+                        app:layout_constraintStart_toStartOf="@+id/etHotelReservaNombre"
+                        app:layout_constraintTop_toBottomOf="@+id/etHotelReservaNombre" />
+
+                    <EditText
+                        android:id="@+id/etHotelReservaTelefono"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:ems="10"
+                        android:hint="Telefono"
+                        android:inputType="text"
+                        android:textColor="@color/white"
+                        android:textColorHint="@color/gray"
+                        app:layout_constraintEnd_toEndOf="@+id/etHotelReservaCorreo"
+                        app:layout_constraintStart_toStartOf="@+id/etHotelReservaCorreo"
+                        app:layout_constraintTop_toBottomOf="@+id/etHotelReservaCorreo" />
+
+                    <androidx.cardview.widget.CardView
+                        android:id="@+id/cardView5"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@android:color/transparent"
+                        app:cardBackgroundColor="@android:color/transparent"
+                        app:cardElevation="0dp"
+                        app:cardMaxElevation="0dp"
+                        app:layout_constraintEnd_toEndOf="@+id/etHotelReservaTelefono"
+                        app:layout_constraintStart_toStartOf="@+id/etHotelReservaTelefono"
+                        app:layout_constraintTop_toBottomOf="@+id/etHotelReservaTelefono">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@android:color/transparent"
+                            android:elevation="0dp"
+                            android:gravity="center"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:id="@+id/tvNumPersons"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginRight="30dp"
+                                android:layout_weight="1"
+                                android:text="@string/hotel_num_personas"
+                                android:textColor="@color/white"
+                                android:textColorHighlight="@color/white"
+                                android:textSize="18sp" />
+
+                            <ImageButton
+                                android:id="@+id/ibtnDecreasePersonsQuantity"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:background="@android:color/transparent"
+                                android:src="@drawable/ic_minus" />
+
+                            <TextView
+                                android:id="@+id/tvPersonsQuantity"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginHorizontal="6dp"
+                                android:layout_weight="1"
+                                android:text="N"
+                                android:textColor="@color/white"
+                                android:textSize="18sp" />
+
+                            <ImageButton
+                                android:id="@+id/ibtnIncreasePersonsQuantity"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:background="@android:color/transparent"
+                                android:src="@drawable/ic_plus" />
+                        </LinearLayout>
+
+                    </androidx.cardview.widget.CardView>
+
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:id="@+id/constraintLayout2"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        app:layout_constraintEnd_toEndOf="@+id/cardView5"
+                        app:layout_constraintStart_toStartOf="@+id/cardView5"
+                        app:layout_constraintTop_toBottomOf="@+id/cardView5">
+
+                        <Button
+                            android:id="@+id/btnHotelReservaSeleccionarInicio"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="8dp"
+                            android:backgroundTint="@color/orange"
+                            android:text="Seleccionar"
+                            app:cornerRadius="8dp"
+                            app:layout_constraintBottom_toBottomOf="@+id/etHotelReservaFechaInicio"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            app:layout_constraintStart_toEndOf="@+id/etHotelReservaFechaInicio"
+                            app:layout_constraintTop_toTopOf="@+id/etHotelReservaFechaInicio" />
+
+                        <EditText
+                            android:id="@+id/etHotelReservaFechaInicio"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:clickable="false"
+                            android:editable="false"
+                            android:ems="10"
+                            android:focusable="false"
+                            android:hint="Fecha de llegada"
+                            android:inputType="date"
+                            android:textColor="@color/white"
+                            android:textColorHint="@color/gray"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toTopOf="parent"
+                            app:layout_constraintVertical_bias="1.0" />
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+            </androidx.cardview.widget.CardView>
+        </ScrollView>
+
+        <Button
+            android:id="@+id/btnHotelServices"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom|center"
+            android:layout_marginHorizontal="8sp"
+            android:backgroundTint="@color/orange"
+            android:fontFamily="@font/league_spartan_bold"
+            android:text="@string/hotel_reserva"
+            android:textColor="@color/white"
+            android:textColorHighlight="@color/white"
+            android:textColorLink="@color/white"
+            android:textSize="18sp"
+            app:cornerRadius="6dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</FrameLayout>

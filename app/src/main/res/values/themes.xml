@@ -1,0 +1,28 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Projecte" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="Theme.Projecte" parent="Base.Theme.Projecte" />
+    <style name="Theme.Projecte.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+    <style name="ThemeOverlay.SearchView" parent="">
+        <!-- Text color -->
+        <item name="android:editTextColor">@color/white</item>
+        <!-- Hint text color -->
+        <item name="android:textColorHint">@color/white</item>
+        <!-- Icon color -->
+        <item name="android:tint">@color/white</item>
+        <!-- Close icon color -->
+        <item name="closeIconTint">@color/white</item>
+        <!-- Close icon color -->
+        <item name="colorControlActivated">@color/white</item>
+
+    </style>
+    <style name="Theme.Projecte.AppBarOverlay" parent="ThemeOverlay.AppCompat.Dark.ActionBar" />
+    <style name="Theme.Projecte.PopupOverlay" parent="ThemeOverlay.AppCompat.Light" />
+</resources>

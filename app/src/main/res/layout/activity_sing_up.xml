@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".presentation.presentation.ui.SingUpActivity">
+
+    <TextView
+        android:id="@+id/textView2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="38dp"
+        android:layout_marginTop="20dp"
+        android:fontFamily="sans-serif-thin"
+        android:text="Register"
+        android:textColor="#000000"
+        android:textSize="34sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btn_signup_Back" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/id_ConstraintLayout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="40dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView2"
+        android:background="@color/white">
+
+        <EditText
+            android:id="@+id/etSingUpPassword2"
+            android:layout_width="331dp"
+            android:layout_height="53dp"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/edittext_border_rectangle"
+            android:ems="10"
+            android:hint="@string/signup_enter_password_hint"
+            android:inputType="textPassword"
+            android:textAlignment="center"
+            android:textColor="@color/black"
+            app:layout_constraintEnd_toEndOf="@+id/etSingUppassword"
+            app:layout_constraintStart_toStartOf="@+id/etSingUppassword"
+            app:layout_constraintTop_toBottomOf="@+id/etSingUppassword" />
+
+        <EditText
+            android:id="@+id/etSingUppassword"
+            android:layout_width="331dp"
+            android:layout_height="53dp"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/edittext_border_rectangle"
+            android:ems="10"
+            android:hint="@string/signup_enter_password_hint"
+            android:inputType="textPassword"
+            android:textAlignment="center"
+            android:textColor="@color/black"
+            app:layout_constraintEnd_toEndOf="@+id/etSingUpEmail"
+            app:layout_constraintStart_toStartOf="@+id/etSingUpEmail"
+            app:layout_constraintTop_toBottomOf="@+id/etSingUpEmail" />
+
+        <EditText
+            android:id="@+id/etSingUpUsername"
+            android:layout_width="331dp"
+            android:layout_height="53dp"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/edittext_border_rectangle"
+            android:ems="10"
+            android:hint="@string/signup_enter_username_hint"
+            android:inputType="text"
+            android:textAlignment="center"
+            android:textColor="@color/black"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+
+        <EditText
+            android:id="@+id/etSingUpEmail"
+            android:layout_width="331dp"
+            android:layout_height="53dp"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/edittext_border_rectangle"
+            android:ems="10"
+            android:hint="@string/signup_enter_email_hint"
+            android:inputType="text"
+            android:textAlignment="center"
+            android:textColor="@color/black"
+            app:layout_constraintEnd_toEndOf="@+id/etSingUpUsername"
+            app:layout_constraintStart_toStartOf="@+id/etSingUpUsername"
+            app:layout_constraintTop_toBottomOf="@+id/etSingUpUsername" />
+
+        <Button
+            android:id="@+id/btnSingUp"
+            android:layout_width="331dp"
+            android:layout_height="60dp"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="#000000"
+            android:text="@string/signup_button"
+            android:textColor="@color/white"
+            android:textSize="24sp"
+            app:cornerRadius="6dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="@+id/etSingUpPassword2"
+            app:layout_constraintTop_toBottomOf="@+id/etSingUpPassword2" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <ImageButton
+        android:id="@+id/btn_signup_Back"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:background="@android:color/transparent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/arrow_back" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_begin="20dp" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_begin="20dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
